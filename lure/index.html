@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0d2b45" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="format-detection" content="telephone=no" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Cpath d=%27M10 32c8-12 26-16 38-6l8 6-8 6c-12 10-30 6-38-6z%27 fill=%27%234fd1c5%27 stroke=%27%23fff%27 stroke-width=%273%27/%3E%3Ccircle cx=%2722%27 cy=%2729%27 r=%273%27 fill=%27%23123%27/%3E%3C/svg%3E"
+    />
+    <title>路亚 · 水下猎手</title>
+    <style>
+      :root {
+        --safe-top: env(safe-area-inset-top, 0px);
+        --safe-bottom: env(safe-area-inset-bottom, 0px);
+        color-scheme: dark;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        overscroll-behavior: none;
+        background: #071a2c;
+        font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+        color: #eaf6ff;
+        user-select: none;
+        -webkit-user-select: none;
+        touch-action: none;
+      }
+
+      #app {
+        position: fixed;
+        inset: 0;
+        overflow: hidden;
+      }
+
+      #stage {
+        position: absolute;
+        inset: 0;
+        touch-action: none;
+      }
+
+      #stage canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+
+      #hud-root {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        z-index: 10;
+      }
+
+      #boot-splash {
+        position: absolute;
+        inset: 0;
+        z-index: 50;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        background: radial-gradient(circle at 50% 30%, #12456b 0%, #0a2843 55%, #061726 100%);
+        color: #cfefff;
+        font-size: 14px;
+        letter-spacing: 2px;
+        transition: opacity 0.45s ease, visibility 0.45s ease;
+      }
+
+      #boot-splash.is-hidden {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+
+      .boot-lure {
+        width: 46px;
+        height: 46px;
+        border-radius: 50% 50% 50% 8px;
+        background: linear-gradient(135deg, #fefefe 0%, #c9d8e8 45%, #7fb7d9 100%);
+        box-shadow: 0 0 24px rgba(140, 220, 255, 0.5);
+        animation: boot-swim 1.3s ease-in-out infinite alternate;
+      }
+
+      @keyframes boot-swim {
+        0% {
+          transform: translateY(-6px) rotate(-14deg);
+        }
+        100% {
+          transform: translateY(7px) rotate(12deg);
+        }
+      }
+    </style>
+    <script type="module" crossorigin src="./assets/game.B4kJ8dtm.js"></script>
+  </head>
+  <body>
+    <div id="app">
+      <div id="stage"></div>
+      <div id="hud-root"></div>
+      <div id="boot-splash">
+        <div class="boot-lure"></div>
+        <div>正在探水下鱼情…</div>
+      </div>
+    </div>
+  </body>
+</html>

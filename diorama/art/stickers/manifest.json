@@ -1,0 +1,1956 @@
+{
+ "version": 2,
+ "generator": "build_object_scenes.py",
+ "items": [
+  {
+   "id": "ob-study-cloudLeft",
+   "file": "ob-study-cloudLeft.webp",
+   "width": 263,
+   "height": 129,
+   "x": 250,
+   "y": 82,
+   "w": 210,
+   "h": 103.0
+  },
+  {
+   "id": "ob-study-pinkCloud",
+   "file": "ob-study-pinkCloud.webp",
+   "width": 190,
+   "height": 110,
+   "x": 455,
+   "y": 95,
+   "w": 150,
+   "h": 86.8
+  },
+  {
+   "id": "ob-study-orangeCloud",
+   "file": "ob-study-orangeCloud.webp",
+   "width": 190,
+   "height": 101,
+   "x": 600,
+   "y": 150,
+   "w": 150,
+   "h": 79.7
+  },
+  {
+   "id": "ob-study-sunDisc",
+   "file": "ob-study-sunDisc.webp",
+   "width": 178,
+   "height": 175,
+   "x": 716,
+   "y": 432,
+   "w": 82,
+   "h": 80.6
+  },
+  {
+   "id": "ob-study-farMountain",
+   "file": "ob-study-farMountain.webp",
+   "width": 227,
+   "height": 120,
+   "x": 855,
+   "y": 505,
+   "w": 180,
+   "h": 95.2
+  },
+  {
+   "id": "ob-study-treeClump",
+   "file": "ob-study-treeClump.webp",
+   "width": 215,
+   "height": 136,
+   "x": 800,
+   "y": 495,
+   "w": 170,
+   "h": 107.5
+  },
+  {
+   "id": "ob-study-pine",
+   "file": "ob-study-pine.webp",
+   "width": 218,
+   "height": 252,
+   "x": 95,
+   "y": 415,
+   "w": 200,
+   "h": 231.2
+  },
+  {
+   "id": "ob-study-pineSprig",
+   "file": "ob-study-pineSprig.webp",
+   "width": 178,
+   "height": 141,
+   "x": 190,
+   "y": 300,
+   "w": 115,
+   "h": 91.1
+  },
+  {
+   "id": "ob-study-willow",
+   "file": "ob-study-willow.webp",
+   "width": 190,
+   "height": 233,
+   "x": 893,
+   "y": 400,
+   "w": 185,
+   "h": 226.9
+  },
+  {
+   "id": "ob-study-sailboat",
+   "file": "ob-study-sailboat.webp",
+   "width": 178,
+   "height": 155,
+   "x": 825,
+   "y": 600,
+   "w": 120,
+   "h": 104.5
+  },
+  {
+   "id": "ob-study-pavilion",
+   "file": "ob-study-pavilion.webp",
+   "width": 378,
+   "height": 384,
+   "x": 385,
+   "y": 355,
+   "w": 350,
+   "h": 355.6
+  },
+  {
+   "id": "ob-study-terraceLeft",
+   "file": "ob-study-terraceLeft.webp",
+   "width": 281,
+   "height": 161,
+   "x": 235,
+   "y": 582,
+   "w": 225,
+   "h": 128.9
+  },
+  {
+   "id": "ob-study-terraceRight",
+   "file": "ob-study-terraceRight.webp",
+   "width": 275,
+   "height": 159,
+   "x": 520,
+   "y": 598,
+   "w": 220,
+   "h": 127.2
+  },
+  {
+   "id": "ob-study-marbleRailing",
+   "file": "ob-study-marbleRailing.webp",
+   "width": 179,
+   "height": 133,
+   "x": 150,
+   "y": 540,
+   "w": 140,
+   "h": 104.0
+  },
+  {
+   "id": "ob-study-grandStairs",
+   "file": "ob-study-grandStairs.webp",
+   "width": 312,
+   "height": 209,
+   "x": 450,
+   "y": 660,
+   "w": 250,
+   "h": 167.5
+  },
+  {
+   "id": "ob-study-smallStairs",
+   "file": "ob-study-smallStairs.webp",
+   "width": 202,
+   "height": 140,
+   "x": 660,
+   "y": 690,
+   "w": 160,
+   "h": 110.9
+  },
+  {
+   "id": "ob-study-miniBridge",
+   "file": "ob-study-miniBridge.webp",
+   "width": 190,
+   "height": 118,
+   "x": 730,
+   "y": 600,
+   "w": 150,
+   "h": 93.2
+  },
+  {
+   "id": "ob-study-woodDock",
+   "file": "ob-study-woodDock.webp",
+   "width": 196,
+   "height": 129,
+   "x": 800,
+   "y": 700,
+   "w": 155,
+   "h": 102.0
+  },
+  {
+   "id": "ob-study-boat",
+   "file": "ob-study-boat.webp",
+   "width": 190,
+   "height": 66,
+   "x": 660,
+   "y": 565,
+   "w": 150,
+   "h": 52.1
+  },
+  {
+   "id": "ob-study-bird",
+   "file": "ob-study-bird.webp",
+   "width": 178,
+   "height": 143,
+   "x": 625,
+   "y": 300,
+   "w": 95,
+   "h": 76.3
+  },
+  {
+   "id": "ob-study-birdFlock",
+   "file": "ob-study-birdFlock.webp",
+   "width": 178,
+   "height": 135,
+   "x": 520,
+   "y": 215,
+   "w": 120,
+   "h": 91.0
+  },
+  {
+   "id": "ob-study-waterBirds",
+   "file": "ob-study-waterBirds.webp",
+   "width": 178,
+   "height": 159,
+   "x": 445,
+   "y": 560,
+   "w": 95,
+   "h": 84.9
+  },
+  {
+   "id": "ob-study-redLanternString",
+   "file": "ob-study-redLanternString.webp",
+   "width": 72,
+   "height": 178,
+   "x": 540,
+   "y": 300,
+   "w": 50,
+   "h": 123.6
+  },
+  {
+   "id": "ob-study-bush",
+   "file": "ob-study-bush.webp",
+   "width": 185,
+   "height": 98,
+   "x": 115,
+   "y": 695,
+   "w": 145,
+   "h": 76.8
+  },
+  {
+   "id": "ob-study-stonePillar",
+   "file": "ob-study-stonePillar.webp",
+   "width": 87,
+   "height": 178,
+   "x": 68,
+   "y": 590,
+   "w": 80,
+   "h": 163.7
+  },
+  {
+   "id": "ob-study-stoneLantern",
+   "file": "ob-study-stoneLantern.webp",
+   "width": 143,
+   "height": 178,
+   "x": 590,
+   "y": 715,
+   "w": 80,
+   "h": 99.6
+  },
+  {
+   "id": "ob-study-stoneLion",
+   "file": "ob-study-stoneLion.webp",
+   "width": 139,
+   "height": 178,
+   "x": 555,
+   "y": 640,
+   "w": 78,
+   "h": 99.9
+  },
+  {
+   "id": "ob-study-miniSteps",
+   "file": "ob-study-miniSteps.webp",
+   "width": 179,
+   "height": 109,
+   "x": 300,
+   "y": 755,
+   "w": 140,
+   "h": 85.3
+  },
+  {
+   "id": "ob-study-stoneBase",
+   "file": "ob-study-stoneBase.webp",
+   "width": 178,
+   "height": 134,
+   "x": 200,
+   "y": 760,
+   "w": 90,
+   "h": 67.8
+  },
+  {
+   "id": "ob-study-rocksLeft",
+   "file": "ob-study-rocksLeft.webp",
+   "width": 215,
+   "height": 114,
+   "x": 225,
+   "y": 735,
+   "w": 170,
+   "h": 90.1
+  },
+  {
+   "id": "ob-study-rocksRight",
+   "file": "ob-study-rocksRight.webp",
+   "width": 210,
+   "height": 111,
+   "x": 790,
+   "y": 770,
+   "w": 165,
+   "h": 87.2
+  },
+  {
+   "id": "ob-study-bronzeCenser",
+   "file": "ob-study-bronzeCenser.webp",
+   "width": 178,
+   "height": 165,
+   "x": 480,
+   "y": 800,
+   "w": 80,
+   "h": 74.2
+  },
+  {
+   "id": "ob-study-wineFlag",
+   "file": "ob-study-wineFlag.webp",
+   "width": 116,
+   "height": 178,
+   "x": 705,
+   "y": 820,
+   "w": 75,
+   "h": 115.1
+  },
+  {
+   "id": "ob-study-woodBench",
+   "file": "ob-study-woodBench.webp",
+   "width": 179,
+   "height": 135,
+   "x": 520,
+   "y": 850,
+   "w": 140,
+   "h": 105.6
+  },
+  {
+   "id": "ob-study-stoneTableSet",
+   "file": "ob-study-stoneTableSet.webp",
+   "width": 178,
+   "height": 138,
+   "x": 640,
+   "y": 890,
+   "w": 130,
+   "h": 100.8
+  },
+  {
+   "id": "ob-study-bronzeLamp",
+   "file": "ob-study-bronzeLamp.webp",
+   "width": 83,
+   "height": 178,
+   "x": 360,
+   "y": 870,
+   "w": 70,
+   "h": 150.1
+  },
+  {
+   "id": "ob-study-wineJar",
+   "file": "ob-study-wineJar.webp",
+   "width": 155,
+   "height": 178,
+   "x": 430,
+   "y": 905,
+   "w": 70,
+   "h": 80.4
+  },
+  {
+   "id": "ob-study-lotusBunch",
+   "file": "ob-study-lotusBunch.webp",
+   "width": 244,
+   "height": 174,
+   "x": 130,
+   "y": 820,
+   "w": 195,
+   "h": 139.1
+  },
+  {
+   "id": "ob-study-lotusLeaf",
+   "file": "ob-study-lotusLeaf.webp",
+   "width": 178,
+   "height": 168,
+   "x": 295,
+   "y": 845,
+   "w": 125,
+   "h": 118.0
+  },
+  {
+   "id": "ob-study-lotusBud",
+   "file": "ob-study-lotusBud.webp",
+   "width": 81,
+   "height": 178,
+   "x": 62,
+   "y": 890,
+   "w": 62,
+   "h": 136.2
+  },
+  {
+   "id": "ob-study-lilyPads",
+   "file": "ob-study-lilyPads.webp",
+   "width": 178,
+   "height": 113,
+   "x": 235,
+   "y": 930,
+   "w": 110,
+   "h": 69.8
+  },
+  {
+   "id": "ob-study-reeds",
+   "file": "ob-study-reeds.webp",
+   "width": 173,
+   "height": 178,
+   "x": 40,
+   "y": 948,
+   "w": 100,
+   "h": 102.9
+  },
+  {
+   "id": "ob-study-pineBranch",
+   "file": "ob-study-pineBranch.webp",
+   "width": 263,
+   "height": 208,
+   "x": 105,
+   "y": 130,
+   "w": 210,
+   "h": 166.1
+  },
+  {
+   "id": "ob-study-mapleBranch",
+   "file": "ob-study-mapleBranch.webp",
+   "width": 190,
+   "height": 166,
+   "x": 660,
+   "y": 70,
+   "w": 150,
+   "h": 131.1
+  },
+  {
+   "id": "ob-study-willowBranch",
+   "file": "ob-study-willowBranch.webp",
+   "width": 256,
+   "height": 258,
+   "x": 780,
+   "y": 110,
+   "w": 205,
+   "h": 206.6
+  },
+  {
+   "id": "ob-study-willowLeaves",
+   "file": "ob-study-willowLeaves.webp",
+   "width": 223,
+   "height": 238,
+   "x": 920,
+   "y": 190,
+   "w": 190,
+   "h": 202.8
+  },
+  {
+   "id": "ob-cafe-moon",
+   "file": "ob-cafe-moon.webp",
+   "width": 178,
+   "height": 172,
+   "x": 820,
+   "y": 110,
+   "w": 130,
+   "h": 125.6
+  },
+  {
+   "id": "ob-cafe-smallMoon",
+   "file": "ob-cafe-smallMoon.webp",
+   "width": 178,
+   "height": 171,
+   "x": 90,
+   "y": 110,
+   "w": 85,
+   "h": 81.7
+  },
+  {
+   "id": "ob-cafe-starrySky",
+   "file": "ob-cafe-starrySky.webp",
+   "width": 190,
+   "height": 182,
+   "x": 470,
+   "y": 80,
+   "w": 150,
+   "h": 143.7
+  },
+  {
+   "id": "ob-cafe-pagoda",
+   "file": "ob-cafe-pagoda.webp",
+   "width": 196,
+   "height": 186,
+   "x": 310,
+   "y": 275,
+   "w": 155,
+   "h": 147.1
+  },
+  {
+   "id": "ob-cafe-farMountains2",
+   "file": "ob-cafe-farMountains2.webp",
+   "width": 210,
+   "height": 94,
+   "x": 185,
+   "y": 465,
+   "w": 165,
+   "h": 73.9
+  },
+  {
+   "id": "ob-cafe-osmanthusTree",
+   "file": "ob-cafe-osmanthusTree.webp",
+   "width": 263,
+   "height": 252,
+   "x": 135,
+   "y": 285,
+   "w": 210,
+   "h": 201.2
+  },
+  {
+   "id": "ob-cafe-distantHouses",
+   "file": "ob-cafe-distantHouses.webp",
+   "width": 312,
+   "height": 297,
+   "x": 555,
+   "y": 400,
+   "w": 250,
+   "h": 238.0
+  },
+  {
+   "id": "ob-cafe-osmanthusSprig",
+   "file": "ob-cafe-osmanthusSprig.webp",
+   "width": 178,
+   "height": 156,
+   "x": 62,
+   "y": 470,
+   "w": 110,
+   "h": 96.4
+  },
+  {
+   "id": "ob-cafe-houseLeft",
+   "file": "ob-cafe-houseLeft.webp",
+   "width": 275,
+   "height": 251,
+   "x": 210,
+   "y": 540,
+   "w": 220,
+   "h": 200.8
+  },
+  {
+   "id": "ob-cafe-houseRight",
+   "file": "ob-cafe-houseRight.webp",
+   "width": 258,
+   "height": 216,
+   "x": 790,
+   "y": 545,
+   "w": 205,
+   "h": 171.6
+  },
+  {
+   "id": "ob-cafe-slabBridge",
+   "file": "ob-cafe-slabBridge.webp",
+   "width": 185,
+   "height": 108,
+   "x": 645,
+   "y": 505,
+   "w": 145,
+   "h": 84.6
+  },
+  {
+   "id": "ob-cafe-archBridge",
+   "file": "ob-cafe-archBridge.webp",
+   "width": 369,
+   "height": 236,
+   "x": 495,
+   "y": 580,
+   "w": 300,
+   "h": 191.9
+  },
+  {
+   "id": "ob-cafe-teahouse",
+   "file": "ob-cafe-teahouse.webp",
+   "width": 312,
+   "height": 285,
+   "x": 130,
+   "y": 715,
+   "w": 250,
+   "h": 228.4
+  },
+  {
+   "id": "ob-cafe-stallRight",
+   "file": "ob-cafe-stallRight.webp",
+   "width": 258,
+   "height": 216,
+   "x": 865,
+   "y": 700,
+   "w": 205,
+   "h": 171.6
+  },
+  {
+   "id": "ob-cafe-smallStall",
+   "file": "ob-cafe-smallStall.webp",
+   "width": 178,
+   "height": 159,
+   "x": 715,
+   "y": 690,
+   "w": 130,
+   "h": 116.1
+  },
+  {
+   "id": "ob-cafe-woodDock",
+   "file": "ob-cafe-woodDock.webp",
+   "width": 179,
+   "height": 127,
+   "x": 430,
+   "y": 705,
+   "w": 140,
+   "h": 99.3
+  },
+  {
+   "id": "ob-cafe-stoneSteps",
+   "file": "ob-cafe-stoneSteps.webp",
+   "width": 179,
+   "height": 129,
+   "x": 365,
+   "y": 790,
+   "w": 140,
+   "h": 100.9
+  },
+  {
+   "id": "ob-cafe-oldWell",
+   "file": "ob-cafe-oldWell.webp",
+   "width": 172,
+   "height": 178,
+   "x": 648,
+   "y": 745,
+   "w": 100,
+   "h": 103.5
+  },
+  {
+   "id": "ob-cafe-teaSet",
+   "file": "ob-cafe-teaSet.webp",
+   "width": 178,
+   "height": 119,
+   "x": 605,
+   "y": 815,
+   "w": 115,
+   "h": 76.9
+  },
+  {
+   "id": "ob-cafe-wupengBoat",
+   "file": "ob-cafe-wupengBoat.webp",
+   "width": 317,
+   "height": 213,
+   "x": 465,
+   "y": 835,
+   "w": 255,
+   "h": 171.3
+  },
+  {
+   "id": "ob-cafe-smallWupeng",
+   "file": "ob-cafe-smallWupeng.webp",
+   "width": 178,
+   "height": 96,
+   "x": 770,
+   "y": 625,
+   "w": 125,
+   "h": 67.4
+  },
+  {
+   "id": "ob-cafe-smallBoat",
+   "file": "ob-cafe-smallBoat.webp",
+   "width": 178,
+   "height": 102,
+   "x": 680,
+   "y": 620,
+   "w": 125,
+   "h": 71.6
+  },
+  {
+   "id": "ob-cafe-stoneLion",
+   "file": "ob-cafe-stoneLion.webp",
+   "width": 152,
+   "height": 178,
+   "x": 245,
+   "y": 625,
+   "w": 85,
+   "h": 99.5
+  },
+  {
+   "id": "ob-cafe-stoneLion2",
+   "file": "ob-cafe-stoneLion2.webp",
+   "width": 129,
+   "height": 178,
+   "x": 585,
+   "y": 640,
+   "w": 78,
+   "h": 107.6
+  },
+  {
+   "id": "ob-cafe-redLanternSolo",
+   "file": "ob-cafe-redLanternSolo.webp",
+   "width": 134,
+   "height": 178,
+   "x": 150,
+   "y": 600,
+   "w": 52,
+   "h": 69.1
+  },
+  {
+   "id": "ob-cafe-roundLantern",
+   "file": "ob-cafe-roundLantern.webp",
+   "width": 135,
+   "height": 178,
+   "x": 300,
+   "y": 640,
+   "w": 62,
+   "h": 81.7
+  },
+  {
+   "id": "ob-cafe-eaveLanterns",
+   "file": "ob-cafe-eaveLanterns.webp",
+   "width": 202,
+   "height": 198,
+   "x": 250,
+   "y": 690,
+   "w": 160,
+   "h": 156.8
+  },
+  {
+   "id": "ob-cafe-redLanternString",
+   "file": "ob-cafe-redLanternString.webp",
+   "width": 96,
+   "height": 178,
+   "x": 655,
+   "y": 455,
+   "w": 70,
+   "h": 129.8
+  },
+  {
+   "id": "ob-cafe-coloredLanternString",
+   "file": "ob-cafe-coloredLanternString.webp",
+   "width": 190,
+   "height": 202,
+   "x": 890,
+   "y": 440,
+   "w": 160,
+   "h": 170.1
+  },
+  {
+   "id": "ob-cafe-lanternRack",
+   "file": "ob-cafe-lanternRack.webp",
+   "width": 126,
+   "height": 178,
+   "x": 940,
+   "y": 600,
+   "w": 105,
+   "h": 148.3
+  },
+  {
+   "id": "ob-cafe-paperLanterns",
+   "file": "ob-cafe-paperLanterns.webp",
+   "width": 89,
+   "height": 178,
+   "x": 940,
+   "y": 690,
+   "w": 65,
+   "h": 130.0
+  },
+  {
+   "id": "ob-cafe-riddleBanners",
+   "file": "ob-cafe-riddleBanners.webp",
+   "width": 172,
+   "height": 178,
+   "x": 755,
+   "y": 520,
+   "w": 80,
+   "h": 82.8
+  },
+  {
+   "id": "ob-cafe-horseLamp",
+   "file": "ob-cafe-horseLamp.webp",
+   "width": 146,
+   "height": 178,
+   "x": 700,
+   "y": 480,
+   "w": 90,
+   "h": 109.7
+  },
+  {
+   "id": "ob-cafe-rabbitLamp",
+   "file": "ob-cafe-rabbitLamp.webp",
+   "width": 149,
+   "height": 178,
+   "x": 350,
+   "y": 925,
+   "w": 80,
+   "h": 95.6
+  },
+  {
+   "id": "ob-cafe-rabbitLantern",
+   "file": "ob-cafe-rabbitLantern.webp",
+   "width": 150,
+   "height": 178,
+   "x": 265,
+   "y": 905,
+   "w": 82,
+   "h": 97.3
+  },
+  {
+   "id": "ob-cafe-lotusLantern",
+   "file": "ob-cafe-lotusLantern.webp",
+   "width": 178,
+   "height": 134,
+   "x": 800,
+   "y": 870,
+   "w": 95,
+   "h": 71.5
+  },
+  {
+   "id": "ob-cafe-lotusLamp2",
+   "file": "ob-cafe-lotusLamp2.webp",
+   "width": 178,
+   "height": 133,
+   "x": 560,
+   "y": 905,
+   "w": 82,
+   "h": 61.3
+  },
+  {
+   "id": "ob-cafe-riverLamp",
+   "file": "ob-cafe-riverLamp.webp",
+   "width": 178,
+   "height": 109,
+   "x": 600,
+   "y": 980,
+   "w": 85,
+   "h": 52.1
+  },
+  {
+   "id": "ob-cafe-osmanthusBranch",
+   "file": "ob-cafe-osmanthusBranch.webp",
+   "width": 220,
+   "height": 227,
+   "x": 335,
+   "y": 120,
+   "w": 180,
+   "h": 185.7
+  },
+  {
+   "id": "ob-cafe-stoneLantern",
+   "file": "ob-cafe-stoneLantern.webp",
+   "width": 178,
+   "height": 177,
+   "x": 70,
+   "y": 800,
+   "w": 100,
+   "h": 99.4
+  },
+  {
+   "id": "ob-cafe-wineJarBasket",
+   "file": "ob-cafe-wineJarBasket.webp",
+   "width": 178,
+   "height": 102,
+   "x": 175,
+   "y": 912,
+   "w": 105,
+   "h": 60.2
+  },
+  {
+   "id": "ob-cafe-osmanthusJars",
+   "file": "ob-cafe-osmanthusJars.webp",
+   "width": 177,
+   "height": 178,
+   "x": 330,
+   "y": 935,
+   "w": 90,
+   "h": 90.5
+  },
+  {
+   "id": "ob-cafe-basketsBarrel",
+   "file": "ob-cafe-basketsBarrel.webp",
+   "width": 178,
+   "height": 114,
+   "x": 92,
+   "y": 878,
+   "w": 80,
+   "h": 51.2
+  },
+  {
+   "id": "ob-cafe-wineFlag",
+   "file": "ob-cafe-wineFlag.webp",
+   "width": 108,
+   "height": 178,
+   "x": 430,
+   "y": 640,
+   "w": 68,
+   "h": 112.1
+  },
+  {
+   "id": "ob-cafe-flowerBed",
+   "file": "ob-cafe-flowerBed.webp",
+   "width": 178,
+   "height": 143,
+   "x": 600,
+   "y": 700,
+   "w": 130,
+   "h": 104.4
+  },
+  {
+   "id": "ob-cafe-lotusCluster",
+   "file": "ob-cafe-lotusCluster.webp",
+   "width": 190,
+   "height": 175,
+   "x": 860,
+   "y": 935,
+   "w": 150,
+   "h": 138.2
+  },
+  {
+   "id": "ob-cafe-pinkLotus2",
+   "file": "ob-cafe-pinkLotus2.webp",
+   "width": 178,
+   "height": 161,
+   "x": 745,
+   "y": 950,
+   "w": 105,
+   "h": 95.0
+  },
+  {
+   "id": "ob-cafe-lotusPink",
+   "file": "ob-cafe-lotusPink.webp",
+   "width": 178,
+   "height": 151,
+   "x": 640,
+   "y": 945,
+   "w": 135,
+   "h": 114.5
+  },
+  {
+   "id": "ob-cafe-willowBranch",
+   "file": "ob-cafe-willowBranch.webp",
+   "width": 166,
+   "height": 178,
+   "x": 955,
+   "y": 520,
+   "w": 100,
+   "h": 107.2
+  },
+  {
+   "id": "ob-cafe-reeds",
+   "file": "ob-cafe-reeds.webp",
+   "width": 161,
+   "height": 178,
+   "x": 42,
+   "y": 955,
+   "w": 100,
+   "h": 110.6
+  },
+  {
+   "id": "ob-arcade-purpleCloud",
+   "file": "ob-arcade-purpleCloud.webp",
+   "width": 312,
+   "height": 158,
+   "x": 290,
+   "y": 95,
+   "w": 250,
+   "h": 126.6
+  },
+  {
+   "id": "ob-arcade-goldenCloud",
+   "file": "ob-arcade-goldenCloud.webp",
+   "width": 263,
+   "height": 137,
+   "x": 760,
+   "y": 110,
+   "w": 210,
+   "h": 109.4
+  },
+  {
+   "id": "ob-arcade-smallCloud",
+   "file": "ob-arcade-smallCloud.webp",
+   "width": 179,
+   "height": 112,
+   "x": 120,
+   "y": 80,
+   "w": 140,
+   "h": 87.6
+  },
+  {
+   "id": "ob-arcade-orangeCloud",
+   "file": "ob-arcade-orangeCloud.webp",
+   "width": 210,
+   "height": 125,
+   "x": 555,
+   "y": 95,
+   "w": 165,
+   "h": 98.2
+  },
+  {
+   "id": "ob-arcade-windmill",
+   "file": "ob-arcade-windmill.webp",
+   "width": 236,
+   "height": 258,
+   "x": 140,
+   "y": 265,
+   "w": 205,
+   "h": 224.1
+  },
+  {
+   "id": "ob-arcade-lighthouse",
+   "file": "ob-arcade-lighthouse.webp",
+   "width": 179,
+   "height": 176,
+   "x": 890,
+   "y": 330,
+   "w": 140,
+   "h": 137.7
+  },
+  {
+   "id": "ob-arcade-hillsideVillage",
+   "file": "ob-arcade-hillsideVillage.webp",
+   "width": 275,
+   "height": 169,
+   "x": 255,
+   "y": 340,
+   "w": 220,
+   "h": 135.2
+  },
+  {
+   "id": "ob-arcade-barn",
+   "file": "ob-arcade-barn.webp",
+   "width": 178,
+   "height": 159,
+   "x": 400,
+   "y": 295,
+   "w": 130,
+   "h": 116.1
+  },
+  {
+   "id": "ob-arcade-farSailboat",
+   "file": "ob-arcade-farSailboat.webp",
+   "width": 178,
+   "height": 151,
+   "x": 610,
+   "y": 330,
+   "w": 95,
+   "h": 80.6
+  },
+  {
+   "id": "ob-arcade-bigSailboat",
+   "file": "ob-arcade-bigSailboat.webp",
+   "width": 171,
+   "height": 178,
+   "x": 765,
+   "y": 415,
+   "w": 125,
+   "h": 130.1
+  },
+  {
+   "id": "ob-arcade-smallSailboat",
+   "file": "ob-arcade-smallSailboat.webp",
+   "width": 178,
+   "height": 153,
+   "x": 600,
+   "y": 468,
+   "w": 90,
+   "h": 77.4
+  },
+  {
+   "id": "ob-arcade-seagull",
+   "file": "ob-arcade-seagull.webp",
+   "width": 178,
+   "height": 141,
+   "x": 650,
+   "y": 250,
+   "w": 85,
+   "h": 67.3
+  },
+  {
+   "id": "ob-arcade-houseBig",
+   "file": "ob-arcade-houseBig.webp",
+   "width": 244,
+   "height": 200,
+   "x": 355,
+   "y": 410,
+   "w": 195,
+   "h": 159.8
+  },
+  {
+   "id": "ob-arcade-houseSmall",
+   "file": "ob-arcade-houseSmall.webp",
+   "width": 210,
+   "height": 180,
+   "x": 95,
+   "y": 560,
+   "w": 165,
+   "h": 141.4
+  },
+  {
+   "id": "ob-arcade-clockTower",
+   "file": "ob-arcade-clockTower.webp",
+   "width": 135,
+   "height": 178,
+   "x": 100,
+   "y": 430,
+   "w": 100,
+   "h": 131.9
+  },
+  {
+   "id": "ob-arcade-bakery",
+   "file": "ob-arcade-bakery.webp",
+   "width": 292,
+   "height": 250,
+   "x": 215,
+   "y": 505,
+   "w": 235,
+   "h": 201.2
+  },
+  {
+   "id": "ob-arcade-bookShop",
+   "file": "ob-arcade-bookShop.webp",
+   "width": 179,
+   "height": 174,
+   "x": 470,
+   "y": 495,
+   "w": 140,
+   "h": 136.1
+  },
+  {
+   "id": "ob-arcade-flowerShop",
+   "file": "ob-arcade-flowerShop.webp",
+   "width": 178,
+   "height": 149,
+   "x": 600,
+   "y": 510,
+   "w": 125,
+   "h": 104.6
+  },
+  {
+   "id": "ob-arcade-cornerHouse",
+   "file": "ob-arcade-cornerHouse.webp",
+   "width": 258,
+   "height": 250,
+   "x": 855,
+   "y": 545,
+   "w": 205,
+   "h": 198.6
+  },
+  {
+   "id": "ob-arcade-pier",
+   "file": "ob-arcade-pier.webp",
+   "width": 244,
+   "height": 193,
+   "x": 715,
+   "y": 540,
+   "w": 195,
+   "h": 154.2
+  },
+  {
+   "id": "ob-arcade-pierSegment",
+   "file": "ob-arcade-pierSegment.webp",
+   "width": 178,
+   "height": 154,
+   "x": 610,
+   "y": 585,
+   "w": 125,
+   "h": 108.1
+  },
+  {
+   "id": "ob-arcade-rowBoat",
+   "file": "ob-arcade-rowBoat.webp",
+   "width": 178,
+   "height": 116,
+   "x": 860,
+   "y": 470,
+   "w": 105,
+   "h": 68.4
+  },
+  {
+   "id": "ob-arcade-miniSteps",
+   "file": "ob-arcade-miniSteps.webp",
+   "width": 178,
+   "height": 152,
+   "x": 330,
+   "y": 590,
+   "w": 115,
+   "h": 98.2
+  },
+  {
+   "id": "ob-arcade-signpost",
+   "file": "ob-arcade-signpost.webp",
+   "width": 137,
+   "height": 178,
+   "x": 400,
+   "y": 585,
+   "w": 88,
+   "h": 114.3
+  },
+  {
+   "id": "ob-arcade-fountain",
+   "file": "ob-arcade-fountain.webp",
+   "width": 258,
+   "height": 220,
+   "x": 505,
+   "y": 660,
+   "w": 205,
+   "h": 174.8
+  },
+  {
+   "id": "ob-arcade-streetLamp",
+   "file": "ob-arcade-streetLamp.webp",
+   "width": 56,
+   "height": 178,
+   "x": 690,
+   "y": 618,
+   "w": 45,
+   "h": 143.0
+  },
+  {
+   "id": "ob-arcade-shortLamp",
+   "file": "ob-arcade-shortLamp.webp",
+   "width": 136,
+   "height": 178,
+   "x": 575,
+   "y": 765,
+   "w": 55,
+   "h": 72.0
+  },
+  {
+   "id": "ob-arcade-flowerPlanter",
+   "file": "ob-arcade-flowerPlanter.webp",
+   "width": 178,
+   "height": 129,
+   "x": 640,
+   "y": 612,
+   "w": 110,
+   "h": 79.7
+  },
+  {
+   "id": "ob-arcade-mooringPost",
+   "file": "ob-arcade-mooringPost.webp",
+   "width": 178,
+   "height": 162,
+   "x": 838,
+   "y": 635,
+   "w": 70,
+   "h": 63.7
+  },
+  {
+   "id": "ob-arcade-well",
+   "file": "ob-arcade-well.webp",
+   "width": 178,
+   "height": 154,
+   "x": 345,
+   "y": 665,
+   "w": 105,
+   "h": 90.8
+  },
+  {
+   "id": "ob-arcade-woodBench",
+   "file": "ob-arcade-woodBench.webp",
+   "width": 178,
+   "height": 134,
+   "x": 620,
+   "y": 755,
+   "w": 115,
+   "h": 86.6
+  },
+  {
+   "id": "ob-arcade-redMailbox",
+   "file": "ob-arcade-redMailbox.webp",
+   "width": 128,
+   "height": 178,
+   "x": 865,
+   "y": 760,
+   "w": 55,
+   "h": 76.5
+  },
+  {
+   "id": "ob-arcade-anchor",
+   "file": "ob-arcade-anchor.webp",
+   "width": 113,
+   "height": 178,
+   "x": 900,
+   "y": 620,
+   "w": 78,
+   "h": 122.9
+  },
+  {
+   "id": "ob-arcade-crateStack",
+   "file": "ob-arcade-crateStack.webp",
+   "width": 178,
+   "height": 152,
+   "x": 455,
+   "y": 770,
+   "w": 95,
+   "h": 81.1
+  },
+  {
+   "id": "ob-arcade-fishingNets",
+   "file": "ob-arcade-fishingNets.webp",
+   "width": 178,
+   "height": 143,
+   "x": 540,
+   "y": 835,
+   "w": 95,
+   "h": 76.3
+  },
+  {
+   "id": "ob-arcade-woodBarrel",
+   "file": "ob-arcade-woodBarrel.webp",
+   "width": 148,
+   "height": 178,
+   "x": 392,
+   "y": 745,
+   "w": 68,
+   "h": 81.8
+  },
+  {
+   "id": "ob-arcade-cart",
+   "file": "ob-arcade-cart.webp",
+   "width": 178,
+   "height": 146,
+   "x": 170,
+   "y": 650,
+   "w": 120,
+   "h": 98.4
+  },
+  {
+   "id": "ob-arcade-dogHouse",
+   "file": "ob-arcade-dogHouse.webp",
+   "width": 178,
+   "height": 156,
+   "x": 770,
+   "y": 735,
+   "w": 105,
+   "h": 92.0
+  },
+  {
+   "id": "ob-arcade-smallTree",
+   "file": "ob-arcade-smallTree.webp",
+   "width": 161,
+   "height": 178,
+   "x": 945,
+   "y": 720,
+   "w": 95,
+   "h": 105.0
+  },
+  {
+   "id": "ob-arcade-barrels",
+   "file": "ob-arcade-barrels.webp",
+   "width": 178,
+   "height": 130,
+   "x": 140,
+   "y": 742,
+   "w": 125,
+   "h": 91.3
+  },
+  {
+   "id": "ob-arcade-whiteFence",
+   "file": "ob-arcade-whiteFence.webp",
+   "width": 202,
+   "height": 122,
+   "x": 95,
+   "y": 885,
+   "w": 160,
+   "h": 96.6
+  },
+  {
+   "id": "ob-arcade-fenceWhite2",
+   "file": "ob-arcade-fenceWhite2.webp",
+   "width": 178,
+   "height": 133,
+   "x": 240,
+   "y": 858,
+   "w": 115,
+   "h": 85.9
+  },
+  {
+   "id": "ob-arcade-woodFence",
+   "file": "ob-arcade-woodFence.webp",
+   "width": 215,
+   "height": 102,
+   "x": 890,
+   "y": 880,
+   "w": 170,
+   "h": 80.7
+  },
+  {
+   "id": "ob-arcade-hen",
+   "file": "ob-arcade-hen.webp",
+   "width": 162,
+   "height": 178,
+   "x": 388,
+   "y": 800,
+   "w": 62,
+   "h": 68.1
+  },
+  {
+   "id": "ob-arcade-cat",
+   "file": "ob-arcade-cat.webp",
+   "width": 178,
+   "height": 167,
+   "x": 270,
+   "y": 925,
+   "w": 80,
+   "h": 75.1
+  },
+  {
+   "id": "ob-arcade-puppy",
+   "file": "ob-arcade-puppy.webp",
+   "width": 178,
+   "height": 164,
+   "x": 165,
+   "y": 935,
+   "w": 82,
+   "h": 75.6
+  },
+  {
+   "id": "ob-arcade-pumpkins",
+   "file": "ob-arcade-pumpkins.webp",
+   "width": 178,
+   "height": 117,
+   "x": 875,
+   "y": 805,
+   "w": 85,
+   "h": 55.9
+  },
+  {
+   "id": "ob-arcade-flowerPatch",
+   "file": "ob-arcade-flowerPatch.webp",
+   "width": 238,
+   "height": 154,
+   "x": 430,
+   "y": 885,
+   "w": 190,
+   "h": 122.9
+  },
+  {
+   "id": "ob-arcade-flowerCluster",
+   "file": "ob-arcade-flowerCluster.webp",
+   "width": 178,
+   "height": 123,
+   "x": 620,
+   "y": 895,
+   "w": 105,
+   "h": 72.6
+  },
+  {
+   "id": "ob-arcade-bigBush",
+   "file": "ob-arcade-bigBush.webp",
+   "width": 178,
+   "height": 125,
+   "x": 735,
+   "y": 885,
+   "w": 125,
+   "h": 87.8
+  },
+  {
+   "id": "ob-arcade-shrub",
+   "file": "ob-arcade-shrub.webp",
+   "width": 178,
+   "height": 120,
+   "x": 70,
+   "y": 925,
+   "w": 125,
+   "h": 84.3
+  },
+  {
+   "id": "ob-palace-sunsetCloud2",
+   "file": "ob-palace-sunsetCloud2.webp",
+   "width": 215,
+   "height": 132,
+   "x": 110,
+   "y": 85,
+   "w": 170,
+   "h": 104.4
+  },
+  {
+   "id": "ob-palace-purpleCloud",
+   "file": "ob-palace-purpleCloud.webp",
+   "width": 215,
+   "height": 133,
+   "x": 640,
+   "y": 165,
+   "w": 170,
+   "h": 105.2
+  },
+  {
+   "id": "ob-palace-snowMountain",
+   "file": "ob-palace-snowMountain.webp",
+   "width": 263,
+   "height": 145,
+   "x": 520,
+   "y": 500,
+   "w": 210,
+   "h": 115.8
+  },
+  {
+   "id": "ob-palace-birdFlock",
+   "file": "ob-palace-birdFlock.webp",
+   "width": 178,
+   "height": 123,
+   "x": 760,
+   "y": 285,
+   "w": 110,
+   "h": 76.0
+  },
+  {
+   "id": "ob-palace-redWallLeft",
+   "file": "ob-palace-redWallLeft.webp",
+   "width": 334,
+   "height": 314,
+   "x": 170,
+   "y": 580,
+   "w": 270,
+   "h": 253.8
+  },
+  {
+   "id": "ob-palace-redWallRight",
+   "file": "ob-palace-redWallRight.webp",
+   "width": 323,
+   "height": 290,
+   "x": 780,
+   "y": 578,
+   "w": 260,
+   "h": 233.4
+  },
+  {
+   "id": "ob-palace-snowyPineTree",
+   "file": "ob-palace-snowyPineTree.webp",
+   "width": 178,
+   "height": 167,
+   "x": 70,
+   "y": 470,
+   "w": 105,
+   "h": 98.5
+  },
+  {
+   "id": "ob-palace-battlements",
+   "file": "ob-palace-battlements.webp",
+   "width": 384,
+   "height": 210,
+   "x": 470,
+   "y": 595,
+   "w": 370,
+   "h": 202.3
+  },
+  {
+   "id": "ob-palace-cornerTower",
+   "file": "ob-palace-cornerTower.webp",
+   "width": 369,
+   "height": 309,
+   "x": 462,
+   "y": 440,
+   "w": 300,
+   "h": 251.2
+  },
+  {
+   "id": "ob-palace-palaceGate",
+   "file": "ob-palace-palaceGate.webp",
+   "width": 179,
+   "height": 169,
+   "x": 680,
+   "y": 610,
+   "w": 140,
+   "h": 132.2
+  },
+  {
+   "id": "ob-palace-snowyRoof",
+   "file": "ob-palace-snowyRoof.webp",
+   "width": 179,
+   "height": 106,
+   "x": 835,
+   "y": 468,
+   "w": 140,
+   "h": 82.9
+  },
+  {
+   "id": "ob-palace-bareTree",
+   "file": "ob-palace-bareTree.webp",
+   "width": 210,
+   "height": 164,
+   "x": 858,
+   "y": 650,
+   "w": 165,
+   "h": 128.9
+  },
+  {
+   "id": "ob-palace-ginkgoTree",
+   "file": "ob-palace-ginkgoTree.webp",
+   "width": 174,
+   "height": 178,
+   "x": 748,
+   "y": 662,
+   "w": 115,
+   "h": 117.6
+  },
+  {
+   "id": "ob-palace-redPlum",
+   "file": "ob-palace-redPlum.webp",
+   "width": 178,
+   "height": 174,
+   "x": 105,
+   "y": 375,
+   "w": 105,
+   "h": 102.6
+  },
+  {
+   "id": "ob-palace-wintersweet2",
+   "file": "ob-palace-wintersweet2.webp",
+   "width": 178,
+   "height": 172,
+   "x": 955,
+   "y": 380,
+   "w": 105,
+   "h": 101.5
+  },
+  {
+   "id": "ob-palace-marbleRailing",
+   "file": "ob-palace-marbleRailing.webp",
+   "width": 384,
+   "height": 177,
+   "x": 470,
+   "y": 712,
+   "w": 340,
+   "h": 156.7
+  },
+  {
+   "id": "ob-palace-stairsLeft",
+   "file": "ob-palace-stairsLeft.webp",
+   "width": 202,
+   "height": 150,
+   "x": 255,
+   "y": 715,
+   "w": 160,
+   "h": 118.8
+  },
+  {
+   "id": "ob-palace-stairsRight",
+   "file": "ob-palace-stairsRight.webp",
+   "width": 202,
+   "height": 144,
+   "x": 705,
+   "y": 715,
+   "w": 160,
+   "h": 114.1
+  },
+  {
+   "id": "ob-palace-snowyMiniSteps",
+   "file": "ob-palace-snowyMiniSteps.webp",
+   "width": 178,
+   "height": 143,
+   "x": 620,
+   "y": 640,
+   "w": 105,
+   "h": 84.4
+  },
+  {
+   "id": "ob-palace-marbleRailingSeg",
+   "file": "ob-palace-marbleRailingSeg.webp",
+   "width": 178,
+   "height": 101,
+   "x": 205,
+   "y": 750,
+   "w": 130,
+   "h": 73.8
+  },
+  {
+   "id": "ob-palace-marblePost",
+   "file": "ob-palace-marblePost.webp",
+   "width": 178,
+   "height": 169,
+   "x": 545,
+   "y": 765,
+   "w": 72,
+   "h": 68.4
+  },
+  {
+   "id": "ob-palace-marblePostSeg",
+   "file": "ob-palace-marblePostSeg.webp",
+   "width": 108,
+   "height": 178,
+   "x": 588,
+   "y": 700,
+   "w": 62,
+   "h": 102.2
+  },
+  {
+   "id": "ob-palace-snowStairs",
+   "file": "ob-palace-snowStairs.webp",
+   "width": 210,
+   "height": 165,
+   "x": 470,
+   "y": 805,
+   "w": 165,
+   "h": 129.6
+  },
+  {
+   "id": "ob-palace-redLantern",
+   "file": "ob-palace-redLantern.webp",
+   "width": 120,
+   "height": 178,
+   "x": 300,
+   "y": 525,
+   "w": 48,
+   "h": 71.2
+  },
+  {
+   "id": "ob-palace-lanternString",
+   "file": "ob-palace-lanternString.webp",
+   "width": 70,
+   "height": 178,
+   "x": 636,
+   "y": 522,
+   "w": 52,
+   "h": 132.2
+  },
+  {
+   "id": "ob-palace-redLantern2",
+   "file": "ob-palace-redLantern2.webp",
+   "width": 139,
+   "height": 178,
+   "x": 390,
+   "y": 505,
+   "w": 44,
+   "h": 56.3
+  },
+  {
+   "id": "ob-palace-palaceLantern",
+   "file": "ob-palace-palaceLantern.webp",
+   "width": 101,
+   "height": 178,
+   "x": 250,
+   "y": 610,
+   "w": 62,
+   "h": 109.3
+  },
+  {
+   "id": "ob-palace-palaceLanterns",
+   "file": "ob-palace-palaceLanterns.webp",
+   "width": 75,
+   "height": 178,
+   "x": 545,
+   "y": 560,
+   "w": 46,
+   "h": 109.2
+  },
+  {
+   "id": "ob-palace-bronzeVat",
+   "file": "ob-palace-bronzeVat.webp",
+   "width": 178,
+   "height": 129,
+   "x": 330,
+   "y": 640,
+   "w": 92,
+   "h": 66.7
+  },
+  {
+   "id": "ob-palace-bronzeCrane",
+   "file": "ob-palace-bronzeCrane.webp",
+   "width": 123,
+   "height": 178,
+   "x": 560,
+   "y": 690,
+   "w": 65,
+   "h": 94.1
+  },
+  {
+   "id": "ob-palace-bronzeCenser",
+   "file": "ob-palace-bronzeCenser.webp",
+   "width": 178,
+   "height": 162,
+   "x": 420,
+   "y": 690,
+   "w": 78,
+   "h": 71.0
+  },
+  {
+   "id": "ob-palace-sundial",
+   "file": "ob-palace-sundial.webp",
+   "width": 121,
+   "height": 178,
+   "x": 800,
+   "y": 700,
+   "w": 72,
+   "h": 105.9
+  },
+  {
+   "id": "ob-palace-snowyLion",
+   "file": "ob-palace-snowyLion.webp",
+   "width": 159,
+   "height": 178,
+   "x": 625,
+   "y": 668,
+   "w": 68,
+   "h": 76.1
+  },
+  {
+   "id": "ob-palace-snowStoneLantern",
+   "file": "ob-palace-snowStoneLantern.webp",
+   "width": 106,
+   "height": 178,
+   "x": 365,
+   "y": 775,
+   "w": 75,
+   "h": 125.9
+  },
+  {
+   "id": "ob-palace-wintersweetBranch",
+   "file": "ob-palace-wintersweetBranch.webp",
+   "width": 178,
+   "height": 170,
+   "x": 62,
+   "y": 560,
+   "w": 130,
+   "h": 124.2
+  },
+  {
+   "id": "ob-palace-snowyBushB",
+   "file": "ob-palace-snowyBushB.webp",
+   "width": 190,
+   "height": 158,
+   "x": 95,
+   "y": 750,
+   "w": 150,
+   "h": 124.7
+  },
+  {
+   "id": "ob-palace-snowyBush2",
+   "file": "ob-palace-snowyBush2.webp",
+   "width": 178,
+   "height": 131,
+   "x": 160,
+   "y": 935,
+   "w": 130,
+   "h": 95.7
+  },
+  {
+   "id": "ob-palace-rocksLeft",
+   "file": "ob-palace-rocksLeft.webp",
+   "width": 210,
+   "height": 149,
+   "x": 150,
+   "y": 810,
+   "w": 165,
+   "h": 117.1
+  },
+  {
+   "id": "ob-palace-rocksRight",
+   "file": "ob-palace-rocksRight.webp",
+   "width": 210,
+   "height": 138,
+   "x": 862,
+   "y": 800,
+   "w": 165,
+   "h": 108.4
+  },
+  {
+   "id": "ob-palace-snowDriftLeftB",
+   "file": "ob-palace-snowDriftLeftB.webp",
+   "width": 269,
+   "height": 150,
+   "x": 210,
+   "y": 860,
+   "w": 215,
+   "h": 119.9
+  },
+  {
+   "id": "ob-palace-snowDriftRightB",
+   "file": "ob-palace-snowDriftRightB.webp",
+   "width": 221,
+   "height": 109,
+   "x": 745,
+   "y": 850,
+   "w": 175,
+   "h": 86.3
+  },
+  {
+   "id": "ob-palace-snowMound",
+   "file": "ob-palace-snowMound.webp",
+   "width": 178,
+   "height": 100,
+   "x": 570,
+   "y": 875,
+   "w": 115,
+   "h": 64.6
+  },
+  {
+   "id": "ob-palace-pineBranchBig",
+   "file": "ob-palace-pineBranchBig.webp",
+   "width": 269,
+   "height": 199,
+   "x": 195,
+   "y": 100,
+   "w": 215,
+   "h": 159.1
+  },
+  {
+   "id": "ob-palace-pineSprigTop",
+   "file": "ob-palace-pineSprigTop.webp",
+   "width": 178,
+   "height": 153,
+   "x": 330,
+   "y": 65,
+   "w": 115,
+   "h": 98.8
+  },
+  {
+   "id": "ob-palace-snowyPineTwig",
+   "file": "ob-palace-snowyPineTwig.webp",
+   "width": 178,
+   "height": 147,
+   "x": 470,
+   "y": 55,
+   "w": 120,
+   "h": 99.1
+  },
+  {
+   "id": "ob-palace-ginkgoBranch",
+   "file": "ob-palace-ginkgoBranch.webp",
+   "width": 286,
+   "height": 159,
+   "x": 800,
+   "y": 100,
+   "w": 230,
+   "h": 127.9
+  },
+  {
+   "id": "ob-palace-ginkgoSmall",
+   "file": "ob-palace-ginkgoSmall.webp",
+   "width": 195,
+   "height": 202,
+   "x": 905,
+   "y": 205,
+   "w": 160,
+   "h": 165.7
+  },
+  {
+   "id": "ob-palace-snowyPineSprigB",
+   "file": "ob-palace-snowyPineSprigB.webp",
+   "width": 179,
+   "height": 157,
+   "x": 560,
+   "y": 120,
+   "w": 140,
+   "h": 122.8
+  }
+ ]
+}
